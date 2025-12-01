@@ -6,7 +6,7 @@ from typing import List
 st.set_page_config(page_title="نظام إدارة المخاطر (BC) - Demo", layout="wide")
 
 # -------------------------
-# تعريف الكلاسات البسيطة
+# تعريف الكلاسات
 # -------------------------
 @dataclass
 class ActionPlan:
@@ -31,7 +31,6 @@ class Risk:
     score: float = 0.0
 
     def calculate_score(self):
-        # صيغة بسيطة: (probability * impact) / 10 — يمكنك تعديلها لاحقًا
         try:
             self.score = (self.probability * self.impact) / 10
         except Exception:
@@ -183,4 +182,3 @@ with col2:
 
 # Footer
 st.markdown("---")
-st.caption("تم تطوير هذا الـ Demo بواسطة مساعد تعليمى — مناسب للعرض كـ مشروع بسيط في محفظتك.")
